@@ -1,4 +1,11 @@
 venv
+.venv
 .idea
+.vscode
 clips
 *.pyc
+__pycache__
+.env
+*.egg-info
+.ruff_cache
+.pytest_cache

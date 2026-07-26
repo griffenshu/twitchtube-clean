@@ -4,10 +4,12 @@ from json import dump
 from pathlib import Path
 
 from moviepy.editor import VideoFileClip, concatenate_videoclips
-from opplast import Upload, __version__ as opplast_version
+from opplast import Upload
+from opplast import __version__ as opplast_version
 
 from twitchtube import __version__ as twitchtube_version
-from .clips import get_clips, download_clips
+
+from .clips import download_clips, get_clips
 from .config import *
 from .exceptions import *
 from .logging import Log as log

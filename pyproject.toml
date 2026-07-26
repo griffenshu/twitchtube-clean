@@ -1,0 +1,26 @@
+[project]
+name = "twitchtube"
+version = "1.6.6"
+description = "Automatically make video compilations of Twitch clips and upload them to YouTube."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["twitchtube"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"twitchtube/video.py" = ["F401", "F403", "F405"]
+"main.py" = ["E722"]

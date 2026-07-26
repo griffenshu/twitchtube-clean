@@ -1,6 +1,5 @@
 from twitchtube.video import make_video
 
-
 make_video(
     data=["c xQcOW", "game Just Chatting"],
     client_id="1hq8ektpki36w5kn37mluioungyqjo",  # example client id (fake)

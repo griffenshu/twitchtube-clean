@@ -2,7 +2,6 @@ import argparse
 
 from twitchtube.video import make_video
 
-
 parser = argparse.ArgumentParser(description="")
 
 
@@ -62,7 +61,7 @@ for key in vars(args):
     arg = getattr(args, key)
 
     try:
-        if not arg == None:
+        if arg is not None:
 
             if key == "tags" or key == "data" or key == "blacklist":
                 arg = arg.split(", ")

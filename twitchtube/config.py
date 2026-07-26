@@ -1,4 +1,12 @@
+import os
 import pathlib
+
+try:
+    from dotenv import load_dotenv
+
+    load_dotenv()
+except ImportError:
+    pass
 
 # Note:
 # Changing FRAMES and or RESOLUTION will heavily impact load on CPU.
@@ -16,9 +24,9 @@ BLACKLIST = [
     "g Pools, Hot Tubs, and Beaches",
 ]  # channels/games you dont want to be included in the video
 
-# twitch
-CLIENT_ID = ""  # Twitch Client ID
-OAUTH_TOKEN = ""  # Twitch OAuth Token
+# twitch — prefer env, fall back to constants below
+CLIENT_ID = os.getenv("TWITCH_CLIENT_ID", "")
+OAUTH_TOKEN = os.getenv("TWITCH_OAUTH_TOKEN", "")
 PERIOD = 24  # how many hours since the clip's creation should've passed e.g. 24, 48 etc 0 for all time
 LANGUAGE = "en"  # en, es, th etc.
 LIMIT = 100  # 1-100

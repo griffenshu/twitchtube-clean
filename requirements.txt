@@ -1,5 +1,6 @@
-moviepy==1.0.3
-colorama~=0.4.4
-selenium<4
-opplast~=1.0.7
-requests~=2.26.0
+moviepy>=1.0.3,<2
+colorama>=0.4.4
+selenium>=4.15
+opplast>=1.0.7
+requests>=2.31
+python-dotenv>=1.0
